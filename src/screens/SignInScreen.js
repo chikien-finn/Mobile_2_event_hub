@@ -15,7 +15,7 @@ import { MaterialCommunityIcons, Feather } from '@expo/vector-icons';
 import colors from '../constants/colors';
 import styles from '../styles/signInStyles';
 
-const SignInScreen = ({ onSignUp, onForgotPassword }) => {
+const SignInScreen = ({ onSignUp, onForgotPassword, onSignIn }) => {
   const [email, setEmail] = useState('');
   const [password, setPassword] = useState('');
   const [rememberMe, setRememberMe] = useState(true);
@@ -92,7 +92,7 @@ const SignInScreen = ({ onSignUp, onForgotPassword }) => {
         </View>
 
         {/* Sign In button */}
-        <TouchableOpacity style={styles.signInButton} activeOpacity={0.8}>
+        <TouchableOpacity style={styles.signInButton} onPress={onSignIn} activeOpacity={0.8}>
           <Text style={styles.signInText}>SIGN IN</Text>
           <View style={styles.arrowCircle}>
             <Feather name="arrow-right" size={20} color={colors.textLight} />

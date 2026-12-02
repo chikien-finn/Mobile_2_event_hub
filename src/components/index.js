@@ -1,4 +1,5 @@
-// Barrel export cho components
-// Import và export tất cả components từ đây để dễ sử dụng
-// Ví dụ: import { Header, Section } from '../components';
-
+export { default as BottomTabBar } from './BottomTabBar';
+export { default as DrawerMenu } from './DrawerMenu';
+export { default as FilterModal } from './FilterModal';
+export { default as InviteFriendModal } from './InviteFriendModal';
+export { default as ShareModal } from './ShareModal';

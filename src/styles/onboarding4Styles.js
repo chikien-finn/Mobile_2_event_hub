@@ -35,6 +35,7 @@ const styles = StyleSheet.create({
     paddingHorizontal: 40 * scale,
     paddingTop: 36 * scale,
     alignItems: 'center',
+    zIndex: 2,
   },
   // Tiêu đề
   title: {
@@ -60,7 +61,6 @@ const styles = StyleSheet.create({
     flexDirection: 'row',
     alignItems: 'center',
     justifyContent: 'space-between',
-    width: '100%',
     paddingHorizontal: 10,
     position: 'absolute',
     bottom: 40 * scale,
